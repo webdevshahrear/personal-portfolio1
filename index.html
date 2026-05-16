@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Shahrear Emon - Web Developer & Liberation War History Digital Archivist</title>
+    <meta name="description"
+        content="Welcome to the portfolio of Shahrear Emon, specializing in modern web solutions and digital archives for liberation war history.">
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Shahrear Emon<span class="text-primary">.</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center">
+                        <a href="contact.html" class="btn btn-primary rounded-pill px-4 btn-sm">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner Slider -->
+        <section id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1920&h=800"
+                        class="carousel-img" alt="Tech Architecture">
+                    <div class="container h-100">
+                        <div class="carousel-caption">
+                            <h2>Precision Engineering, Elegant Design</h2>
+                            <p>Crafting premium digital experiences that push the boundaries of modern web architecture.
+                            </p>
+                            <a href="portfolio.html" class="btn btn-primary btn-lg">View Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1920&h=800"
+                        class="carousel-img" alt="Clean Code">
+                    <div class="container h-100">
+                        <div class="carousel-caption">
+                            <h2>Code That Scales, Solutions That Last</h2>
+                            <p>Specializing in high-performance full-stack applications built for global impact.</p>
+                            <a href="services.html" class="btn btn-primary btn-lg">Explore Services</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1920&h=800"
+                        class="carousel-img" alt="Global Network">
+                    <div class="container h-100">
+                        <div class="carousel-caption">
+                            <h2>Preserving Legacy Through Innovation</h2>
+                            <p>Merging historical significance with cutting-edge technology to create meaningful digital
+                                archives.</p>
+                            <a href="contact.html" class="btn btn-primary btn-lg">Get In Touch</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=800"
+                            class="img-fluid rounded-4 shadow-lg" alt="Shahrear Emon">
+                    </div>
+                    <div class="col-lg-7 ps-lg-5">
+                        <h2 class="section-title">About <span class="title">Me</span></h2>
+                        <p class="lead text-muted mb-4">I am a passionate Full-Stack Developer with over 8 years of
+                            experience in crafting high-end digital solutions.</p>
+                        <p class="mb-4">My journey in technology started with a simple curiosity for how things work on
+                            the web, which evolved into a career dedicated to building performant and accessible
+                            applications. I am particularly proud of my work on digital archives for <strong>liberation
+                                war history</strong>, preserving vital records for future generations.</p>
+  
+                        <a href="about.html" class="btn btn-primary">Learn More About Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision -->
+        <section id="mission" class="section-padding bg-slate-100">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <h2 class="section-title">Mission & <span class="title">Vision</span></h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="service-card text-center">
+                            <div class="service-icon"><i class="bi bi-rocket-takeoff"></i></div>
+                            <h3>Our Mission</h3>
+                            <p>To provide innovative, scalable, and high-quality digital solutions that empower
+                                individuals and organizations to reach their full potential in the digital age.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-card text-center">
+                            <div class="service-icon"><i class="bi bi-eye"></i></div>
+                            <h3>Our Vision</h3>
+                            <p>To be a global leader in technological innovation, setting new standards for quality,
+                                accessibility, and user-centric design in every project we undertake.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding bg-white">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <h2 class="section-title">Services <span class="title">I Offer</span></h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-code-slash"></i></div>
+                            <h4>Web Development</h4>
+                            <p>Custom websites built with the latest technologies focusing on speed and responsiveness.
+                            </p>
+                            <a href="services.html" class="text-primary text-decoration-none fw-bold">Read More <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-phone"></i></div>
+                            <h4>App Development</h4>
+                            <p>Powerful mobile applications for iOS and Android with seamless user experiences.</p>
+                            <a href="services.html" class="text-primary text-decoration-none fw-bold">Read More <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-palette"></i></div>
+                            <h4>UI/UX Design</h4>
+                            <p>Modern and intuitive interfaces designed to engage users and improve conversions.</p>
+                            <a href="services.html" class="text-primary text-decoration-none fw-bold">Read More <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Feedback -->
+        <section id="testimonials" class="section-padding bg-slate-50">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col-12">
+                        <h2 class="section-title">Client <span class="title">Feedback</span></h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="mb-3 text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="fst-italic">"John delivered our project on time and exceeded all our expectations.
+                                His attention to detail is remarkable."</p>
+                            <div class="d-flex align-items-center mt-4">
+                                <div class="fw-bold">Sarah Johnson</div>
+                                <div class="ms-2 text-muted small">| CEO, TechFlow</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="mb-3 text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="fst-italic">"The best developer we've worked with. The code is clean, documented,
+                                and extremely performant."</p>
+                            <div class="d-flex align-items-center mt-4">
+                                <div class="fw-bold">Michael Chen</div>
+                                <div class="ms-2 text-muted small">| CTO, Creative Solutions</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="mb-3 text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-half"></i>
+                            </div>
+                            <p class="fst-italic">"Highly professional and communicative throughout the process. Highly
+                                recommended."</p>
+                            <div class="d-flex align-items-center mt-4">
+                                <div class="fw-bold">Emily Davis</div>
+                                <div class="ms-2 text-muted small">| Founder, EcoStart</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <p class="datetime text-center" ></p>
+                    <p class="text-center  small mb-0 ">&copy; 2026 Shahrear Emon. All rights reserved.</p>
+                </div>
+            </div>
+  
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
